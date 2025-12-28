@@ -1,0 +1,56 @@
+body{
+    direction: rtl;
+    font-family: Arial;
+    background-color: #fff0f6;
+}
+
+/* القائمة */
+.menu{
+    list-style: none;
+    width: 180px;
+    padding: 10px;
+}
+
+.menu li{
+    margin: 6px 0;
+}
+
+.menu a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+/* المحتوى */
+.content{
+    margin-right: 200px;
+    margin-top: -120px;
+}
+
+h2, h3{
+    color: #ff66b2;
+}
+
+/* نموذج الاتصال */
+.contact-form{
+    width: 280px;
+    border: 2px solid #ff66b2;
+    padding: 15px;
+}
+
+input, textarea{
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+button{
+    background-color: #ff66b2;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+}
+
+.back{
+    display: block;
+    margin-top: 10px;
+}
